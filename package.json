@@ -6,14 +6,13 @@
   "type": "module",
   "workspaces": ["packages/*"],
   "scripts": {
-    "check-types": "lerna run check-types",
-    "build": "lerna run build",
-    "lint": "lerna run lint",
+    "check-types": "yarn --cwd packages/discv5 check-types && yarn --cwd packages/enr check-types",
+    "build": "yarn --cwd packages/discv5/build && yarn --cwd packages/enr build",
+    "lint": "yarn --cwd packages/discv5/lint && yarn --cwd packages/enr lint",
     "prepublishOnly": "yarn build",
-    "publish": "lerna publish from-package --yes --no-verify-access",
-    "test": "lerna run test",
-    "test:unit": "lerna run test:unit",
-    "test:e2e": "lerna run test:e2e"
+    "test": "yarn --cwd packages/discv5/test && yarn --cwd packages/enr test",
+    "test:unit": "yarn --cwd packages/discv5/test:unit && yarn --cwd packages/enr test:unit",
+    "test:e2e": "yarn --cwd packages/discv5/test:e2e && yarn --cwd packages/enr test:e2e"
   },
   "pre-push": [
     "lint"
@@ -31,7 +30,6 @@
     "eslint": "^8.17.0",
     "eslint-plugin-prettier": "^4.0.0",
     "karma": "^4.3.0",
-    "lerna": "^7.4.2",
     "mocha": "^10.0.0",
     "nyc": "^14.1.1",
     "prettier": "^2.6.2",
