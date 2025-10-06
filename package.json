@@ -1,7 +1,9 @@
 {
-  "name": "discv5-monorepo",
+  "name": "@aztec/discv5-monorepo",
   "private": true,
   "version": "0.0.0",
+  "repository": "https://github.com/AztecProtocol/discv5",
+  "publishConfig": { "registry": "https://npm.pkg.github.com/" },
   "description": "Discovery V5 monorepo",
   "type": "module",
   "workspaces": ["packages/*"],
