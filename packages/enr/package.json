@@ -2,6 +2,8 @@
   "name": "@aztec/enr",
   "version": "3.0.0-backport-306",
   "description": "Ethereum name record",
+  "repository": "https://github.com/AztecProtocol/discv5",
+  "publishConfig": { "registry": "https://npm.pkg.github.com/" },
   "type": "module",
   "files": [
     "lib"
