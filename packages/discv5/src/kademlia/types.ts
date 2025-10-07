@@ -1,6 +1,6 @@
 import { EventEmitter } from "events";
 import StrictEventEmitter from "strict-event-emitter-types";
-import { ENR, NodeId } from "@chainsafe/enr";
+import { ENR, NodeId } from "@aztec/enr";
 
 export interface IBucketEvents {
   /**

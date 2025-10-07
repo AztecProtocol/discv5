@@ -3,18 +3,20 @@
   "private": true,
   "version": "0.0.0",
   "repository": "https://github.com/AztecProtocol/discv5",
-  "publishConfig": { "registry": "https://npm.pkg.github.com/" },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  },
   "description": "Discovery V5 monorepo",
   "type": "module",
-  "workspaces": ["packages/*"],
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
-    "check-types": "yarn --cwd packages/discv5 check-types && yarn --cwd packages/enr check-types",
-    "build": "yarn --cwd packages/discv5/build && yarn --cwd packages/enr build",
-    "lint": "yarn --cwd packages/discv5/lint && yarn --cwd packages/enr lint",
-    "prepublishOnly": "yarn build",
-    "test": "yarn --cwd packages/discv5/test && yarn --cwd packages/enr test",
-    "test:unit": "yarn --cwd packages/discv5/test:unit && yarn --cwd packages/enr test:unit",
-    "test:e2e": "yarn --cwd packages/discv5/test:e2e && yarn --cwd packages/enr test:e2e"
+    "build": "yarn --cwd packages/discv5 build && yarn --cwd packages/enr build",
+    "lint": "yarn --cwd packages/discv5 lint && yarn --cwd packages/enr lint",
+    "test": "yarn --cwd packages/enr test && yarn --cwd packages/discv5 test ",
+    "test:unit": "yarn --cwd packages/discv5 test:unit && yarn --cwd packages/enr test:unit",
+    "test:e2e": "yarn --cwd packages/discv5 test:e2e && yarn --cwd packages/enr test:e2e"
   },
   "pre-push": [
     "lint"
@@ -25,6 +27,7 @@
     "@types/chai": "^4.2.0",
     "@types/debug": "^4.1.5",
     "@types/eslint": "^6.1.3",
+    "@types/mocha": "^10",
     "@types/node": "^20.6.0",
     "@typescript-eslint/eslint-plugin": "^5.27.1",
     "@typescript-eslint/parser": "^5.27.1",
@@ -36,8 +39,8 @@
     "nyc": "^14.1.1",
     "prettier": "^2.6.2",
     "ts-node": "^10.8.1",
-    "typescript": "^4.7.3",
     "tsx": "^4",
-    "@types/mocha": "^10"
-  }
+    "typescript": "^4.7.3"
+  },
+  "packageManager": "yarn@4.5.2"
 }

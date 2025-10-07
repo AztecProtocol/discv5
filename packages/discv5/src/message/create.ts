@@ -1,5 +1,5 @@
 import { randomBytes, toBytes } from "@noble/hashes/utils";
-import { bytesToBigint, SequenceNumber, ENR } from "@chainsafe/enr";
+import { bytesToBigint, SequenceNumber, ENR } from "@aztec/enr";
 
 import {
   RequestId,

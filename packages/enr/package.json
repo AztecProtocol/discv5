@@ -2,8 +2,13 @@
   "name": "@aztec/enr",
   "version": "3.0.0-backport-306",
   "description": "Ethereum name record",
-  "repository": "https://github.com/AztecProtocol/discv5",
-  "publishConfig": { "registry": "https://npm.pkg.github.com/" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChainSafe/discv5.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  },
   "type": "module",
   "files": [
     "lib"
@@ -35,10 +40,6 @@
   "pre-push": [
     "lint"
   ],
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ChainSafe/discv5.git"
-  },
   "keywords": [
     "discovery",
     "discv5",
@@ -54,9 +55,9 @@
   "devDependencies": {
     "@libp2p/peer-id-factory": "^4.0.3",
     "@types/bn.js": "^4.11.5",
+    "@types/mocha": "^10",
     "mocha": "^10",
-    "tsx": "^4",
-    "@types/mocha": "^10"
+    "tsx": "^4"
   },
   "dependencies": {
     "@ethereumjs/rlp": "^5.0.2",

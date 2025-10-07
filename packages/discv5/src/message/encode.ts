@@ -15,7 +15,7 @@ import {
   ITalkReqMessage,
   ITalkRespMessage,
 } from "./types.js";
-import { bigintToBytes } from "@chainsafe/enr";
+import { bigintToBytes } from "@aztec/enr";
 
 export function encode(message: Message): Uint8Array {
   switch (message.type) {
